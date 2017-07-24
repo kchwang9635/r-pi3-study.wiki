@@ -4,3 +4,7 @@ Welcome to the r-pi3-study wiki!
 1. http://pi.cs.man.ac.uk/download/Raspberry_Pi_Education_Manual.pdf
 2. https://www.raspberrypi.org/resources/
   * https://www.raspberrypi.org/resources/learn/
+
+
+# python
+ * [Learn Python in 10 minutes](https://www.stavros.io/tutorials/python/)
